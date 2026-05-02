@@ -1,0 +1,10 @@
+<RCC>
+  <qresource prefix="HangmanParts">
+    <file>stickmanleg1.png</file>
+    <file>stickmanleg2.png</file>
+    <file>stickmanhead.png</file>
+    <file>stickmanbody.png</file>
+    <file>stickmanhead.png</file>
+    <file>noose.png</file>
+  </qresource>
+</RCC>
